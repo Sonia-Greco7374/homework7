@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JavaScript Interactivity Demo</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<h1>Interactive Web Page</h1>
+<!-- Requirement 1: Button changes content -->
+<section>
+<h2>Button Changes Content</h2>
+<p id="message">Click the button to change this text.</p>
+<button id="changeTextBtn">Change Text</button>
+</section>
+<!-- Requirement 2: Style changes on input -->
+<section>
+<h2>Style Changes on Input</h2>
+<input type="text" id="colorInput" placeholder="Type something...">
+<p id="colorText">This text changes color while you type.</p>
+</section>
+ 
+<!-- Requirement 3: Dynamic List -->
+<section>
+<h2>Dynamic To-Do List</h2>
+ 
+<input type="text" id="itemInput" placeholder="Enter a list item">
+<button id="addItemBtn">Add Item</button>
+ 
+<ul id="itemList"></ul>
+</section>
+ 
+<script src="script.js"></script>
+</body>
+</html>
